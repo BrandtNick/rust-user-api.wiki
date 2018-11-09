@@ -1,0 +1,1 @@
+To use it, simple run it with "cargo run --release".
